@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf9f6;
+    color: #292929;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #e8e5df;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292929;
+    font-size: 14px;
+}
+
+main {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.hero input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.discover h2 {
+    margin-bottom: 8px;
+}
+
+.discover > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.post {
+    background-color: white;
+    border: 1px solid #e8e5df;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.category {
+    color: #9a8066;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.post h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.post > p:last-child {
+    color: #777;
+    line-height: 1.6;
+}
